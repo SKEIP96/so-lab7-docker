@@ -1,0 +1,47 @@
+﻿[
+    {
+        "name":  "HTML главной страницы (HTTP 200)",
+        "status":  "PASS",
+        "details":  "ok"
+    },
+    {
+        "name":  "CSS через reverse proxy /styles/style.css",
+        "status":  "PASS",
+        "details":  "ok"
+    },
+    {
+        "name":  "Izobrazhenie cherez reverse proxy /images/avatar.png",
+        "status":  "PASS",
+        "details":  "ok"
+    },
+    {
+        "name":  "Fayl Docker Volume dostupen po HTTP",
+        "status":  "PASS",
+        "details":  "ok"
+    },
+    {
+        "name":  "Konteyner web resolvit DNS-imya images",
+        "status":  "PASS",
+        "details":  "ok"
+    },
+    {
+        "name":  "Konteyner web resolvit DNS-imya styles",
+        "status":  "PASS",
+        "details":  "ok"
+    },
+    {
+        "name":  "Vnutrennie porty images ne opublikovany na host",
+        "status":  "PASS",
+        "details":  "ok"
+    },
+    {
+        "name":  "Vnutrennie porty styles ne opublikovany na host",
+        "status":  "PASS",
+        "details":  "ok"
+    },
+    {
+        "name":  "Vse tri konteynera v seti lab7-net",
+        "status":  "PASS",
+        "details":  "ok"
+    }
+]

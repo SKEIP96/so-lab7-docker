@@ -1,0 +1,6 @@
+*.md
+.git
+.gitignore
+generate_assets.py
+__pycache__
+*.pyc

@@ -1,0 +1,17 @@
+﻿[
+    {
+        "CreatedAt": "2026-12-02T19:10:00Z",
+        "Driver": "local",
+        "Labels": {
+            "com.docker.compose.config-hash": "8fb1ac36366106c6050e9349d3246a6d81cc5f9a9fd919c432d9724eb6d001a6",
+            "com.docker.compose.project": "lab7-docker",
+            "com.docker.compose.version": "5.1.3",
+            "com.docker.compose.volume": "lab7-images-data"
+        },
+        "Mountpoint": "/var/lib/docker/volumes/lab7-images-data/_data",
+        "Name": "lab7-images-data",
+        "Options": null,
+        "Scope": "local"
+    }
+]
+

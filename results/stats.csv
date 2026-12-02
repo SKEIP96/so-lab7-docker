@@ -1,0 +1,4 @@
+﻿name,cpu,mem_usage,mem_perc,pids
+lab7-web,0.00%,13.88MiB / 64MiB,21.69%,17
+lab7-images,0.00%,14.37MiB / 48MiB,29.93%,17
+lab7-styles,0.00%,13.91MiB / 48MiB,28.99%,17

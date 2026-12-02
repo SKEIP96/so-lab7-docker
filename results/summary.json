@@ -1,0 +1,44 @@
+{
+  "collected_at": "2026-12-02T21:15:00",
+  "docker": {
+    "client": "29.5.2",
+    "engine": "29.5.2",
+    "desktop": "4.75.0",
+    "compose": "v5.1.3",
+    "os": "linux/amd64 via Docker Desktop WSL2"
+  },
+  "site": "http://127.0.0.1:8080",
+  "containers_running": ["lab7-web", "lab7-images", "lab7-styles"],
+  "images_mb": {
+    "lab7-web:1.0": 73.2,
+    "lab7-images:1.0": 73.3,
+    "lab7-styles:1.0": 73.2,
+    "lab7-lab1:1.0": 562
+  },
+  "stats": {
+    "lab7-web": {"cpu_percent": 0.0, "ram_mib": 13.88, "pids": 17},
+    "lab7-images": {"cpu_percent": 0.0, "ram_mib": 14.37, "pids": 17},
+    "lab7-styles": {"cpu_percent": 0.0, "ram_mib": 13.91, "pids": 17}
+  },
+  "startup_ms_until_healthy": {
+    "all": 11280.1,
+    "lab7-web": 5331.9,
+    "lab7-images": 5822.7,
+    "lab7-styles": 5278.5,
+    "note": "Включает ожидание healthcheck (start_period 5s, interval 10s). Сам Nginx стартует быстрее."
+  },
+  "http_avg_ms": {
+    "html": 42.5,
+    "css": 31.6,
+    "image": 31.1
+  },
+  "volume": {
+    "name": "lab7-images-data",
+    "demo_file_du": "8.0K",
+    "survived_recreate": true
+  },
+  "tests_passed": 9,
+  "tests_failed": 0,
+  "docker_hub_push": false,
+  "reason_no_push": "Нет авторизации Docker Hub. Команды login/tag/push описаны в docs/commands.md."
+}

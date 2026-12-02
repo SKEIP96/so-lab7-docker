@@ -1,0 +1,4 @@
+Lab7 Docker Volume demo
+This file lives in the named volume lab7-images-data.
+It remains after container recreate if the volume is not deleted.
+Seeded-from-image: yes

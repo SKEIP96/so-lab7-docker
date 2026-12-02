@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<rect width="100%" height="100%" fill="#0b1220"/>
+<text x="24" y="36" fill="#e6eefc" font-size="20" font-family="Segoe UI, sans-serif">Использование CPU контейнерами</text>
+<text x="24" y="400" fill="#93a4c3" font-size="12" font-family="Segoe UI, sans-serif">Источник: results/*.csv · единица: %</text>
+<rect x="100.0" y="340.0" width="144.8" height="0.0" rx="8" fill="#3b82f6"/>
+<text x="172.4" y="332.0" fill="#e6eefc" font-size="13" text-anchor="middle">0.0</text>
+<text x="172.4" y="372" fill="#93a4c3" font-size="13" text-anchor="middle">web</text>
+<rect x="363.3" y="340.0" width="144.8" height="0.0" rx="8" fill="#22d3ee"/>
+<text x="435.8" y="332.0" fill="#e6eefc" font-size="13" text-anchor="middle">0.0</text>
+<text x="435.8" y="372" fill="#93a4c3" font-size="13" text-anchor="middle">images</text>
+<rect x="626.7" y="340.0" width="144.8" height="0.0" rx="8" fill="#818cf8"/>
+<text x="699.1" y="332.0" fill="#e6eefc" font-size="13" text-anchor="middle">0.0</text>
+<text x="699.1" y="372" fill="#93a4c3" font-size="13" text-anchor="middle">styles</text>
+</svg>

@@ -1,0 +1,8 @@
+experiment,html,css,image,comment
+all_up,200,200,200,Все контейнеры работают
+styles_stopped,200,504,200,docker compose stop styles
+styles_restored,200,200,200,docker compose start styles
+images_stopped,200,200,502,docker compose stop images
+images_restored,200,200,200,docker compose start images
+styles_paused,200,ERROR,200,docker pause lab7-styles
+styles_unpaused,200,200,200,docker unpause lab7-styles

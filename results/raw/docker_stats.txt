@@ -1,0 +1,5 @@
+﻿CONTAINER ID   NAME          CPU %     MEM USAGE / LIMIT   MEM %     NET I/O         BLOCK I/O    PIDS
+f3bcba0ef423   lab7-web      0.00%     13.39MiB / 64MiB    20.93%    1.12kB / 126B   0B / 4.1kB   17
+511f2d8e61b4   lab7-images   0.00%     14.37MiB / 48MiB    29.93%    998B / 126B     0B / 4.1kB   17
+263693efd50a   lab7-styles   0.00%     13.91MiB / 48MiB    28.99%    872B / 126B     0B / 4.1kB   17
+

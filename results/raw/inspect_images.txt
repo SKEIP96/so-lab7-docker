@@ -1,0 +1,292 @@
+﻿[
+    {
+        "Id": "511f2d8e61b4fff758d7655a4d7858e49009e11f36254c1fe995975952cea20f",
+        "Created": "2026-12-02T19:12:27.161763378Z",
+        "Path": "/docker-entrypoint.sh",
+        "Args": [
+            "/usr/local/bin/seed-and-run.sh"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 12188,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-02T19:14:58.430377053Z",
+            "FinishedAt": "2026-12-02T19:14:58.161190787Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-12-02T19:14:46.289546917Z",
+                        "End": "2026-12-02T19:14:46.348796163Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-02T19:14:56.349619789Z",
+                        "End": "2026-12-02T19:14:56.415047984Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-02T19:15:03.580437372Z",
+                        "End": "2026-12-02T19:15:03.636290656Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-02T19:15:13.637760415Z",
+                        "End": "2026-12-02T19:15:13.691083119Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-02T19:15:23.69229472Z",
+                        "End": "2026-12-02T19:15:23.749719895Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:27cb6d95a4597d8143c76b78ecc541b5a02c7e11a6ca9a14bb4e0f5dcab2ef28",
+        "ResolvConfPath": "/var/lib/docker/containers/511f2d8e61b4fff758d7655a4d7858e49009e11f36254c1fe995975952cea20f/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/511f2d8e61b4fff758d7655a4d7858e49009e11f36254c1fe995975952cea20f/hostname",
+        "HostsPath": "/var/lib/docker/containers/511f2d8e61b4fff758d7655a4d7858e49009e11f36254c1fe995975952cea20f/hosts",
+        "LogPath": "/var/lib/docker/containers/511f2d8e61b4fff758d7655a4d7858e49009e11f36254c1fe995975952cea20f/511f2d8e61b4fff758d7655a4d7858e49009e11f36254c1fe995975952cea20f-json.log",
+        "Name": "/lab7-images",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "lab7-images-data:/usr/share/nginx/html/persistent:rw"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "lab7-net",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 50331648,
+            "NanoCpus": 300000000,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 100663296,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [
+            {
+                "Type": "volume",
+                "Name": "lab7-images-data",
+                "Source": "/var/lib/docker/volumes/lab7-images-data/_data",
+                "Destination": "/usr/share/nginx/html/persistent",
+                "Driver": "local",
+                "Mode": "rw",
+                "RW": true,
+                "Propagation": ""
+            }
+        ],
+        "Config": {
+            "Hostname": "511f2d8e61b4",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "80/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NGINX_VERSION=1.27.4",
+                "PKG_RELEASE=1",
+                "DYNPKG_RELEASE=1",
+                "NJS_VERSION=0.8.9",
+                "NJS_RELEASE=1"
+            ],
+            "Cmd": [
+                "/usr/local/bin/seed-and-run.sh"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD",
+                    "wget",
+                    "-q",
+                    "--spider",
+                    "http://127.0.0.1/avatar.png"
+                ],
+                "Interval": 10000000000,
+                "Timeout": 3000000000,
+                "StartPeriod": 5000000000,
+                "Retries": 5
+            },
+            "Image": "lab7-images:1.0",
+            "Volumes": null,
+            "WorkingDir": "/usr/share/nginx/html",
+            "Entrypoint": [
+                "/docker-entrypoint.sh"
+            ],
+            "Labels": {
+                "com.docker.compose.config-hash": "7e6e3c05e51fdfae40d40060d49617beb2b277907b61026378313bc95a90a2be",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "",
+                "com.docker.compose.image": "sha256:27cb6d95a4597d8143c76b78ecc541b5a02c7e11a6ca9a14bb4e0f5dcab2ef28",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "lab7-docker",
+                "com.docker.compose.project.config_files": "D:\\UNIVER 5 KURS\\SO\\laba7\\Lab7_Docker\\docker-compose.yml",
+                "com.docker.compose.project.working_dir": "D:\\UNIVER 5 KURS\\SO\\laba7\\Lab7_Docker",
+                "com.docker.compose.replace": "lab7-images",
+                "com.docker.compose.service": "images",
+                "com.docker.compose.version": "5.1.3",
+                "maintainer": "NGINX Docker Maintainers \u003cdocker-maint@nginx.com\u003e",
+                "org.opencontainers.image.description": "Static images and Docker volume demo",
+                "org.opencontainers.image.title": "lab7-images",
+                "org.opencontainers.image.version": "1.0"
+            },
+            "StopSignal": "SIGQUIT",
+            "StopTimeout": 1
+        },
+        "NetworkSettings": {
+            "SandboxID": "be55e95cabff730c84d8f21e0cd4b9026646d8f8bf4733e28b4de41a44684c76",
+            "SandboxKey": "/var/run/docker/netns/be55e95cabff",
+            "Ports": {
+                "80/tcp": null
+            },
+            "Networks": {
+                "lab7-net": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "lab7-images",
+                        "images"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "96c0984dbddc30834396be8506e38d2e9a1850fd38f951f0995c3e418bb15f49",
+                    "EndpointID": "4532a1958c5e10df62c90815a8acc9f214482090bdb99837108e21ac8351b3e5",
+                    "Gateway": "172.19.0.1",
+                    "IPAddress": "172.19.0.2",
+                    "MacAddress": "fe:99:5c:64:d4:1c",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "lab7-images",
+                        "images",
+                        "511f2d8e61b4"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:0e66a584bdc130389bd9351cd14ece52deb5db4ed63aa9bae430daecdafed146",
+            "size": 3125,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]
+

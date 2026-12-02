@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV студента — Лабораторная 7 Docker</title>
+    <link rel="stylesheet" href="/styles/style.css">
+    <link rel="icon" href="/images/utm-mark.png" type="image/png">
+</head>
+<body>
+    <header class="topbar">
+        <a class="logo" href="#hero">
+            <img src="/images/utm-mark.png" alt="Эмблема UTM" width="36" height="36">
+            <span>CV / Lab 7</span>
+        </a>
+        <input id="nav-toggle" class="nav-toggle" type="checkbox">
+        <label class="nav-button" for="nav-toggle" aria-label="Открыть меню">Меню</label>
+        <nav class="menu">
+            <a href="#about">Обо мне</a>
+            <a href="#education">Образование</a>
+            <a href="#skills">Навыки</a>
+            <a href="#projects">Проекты</a>
+            <a href="#contact">Контакты</a>
+            <a href="#architecture">Архитектура</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">Universitatea Tehnică a Moldovei · FCIM</p>
+                <h1>[Имя Фамилия]</h1>
+                <p class="lead">Студент группы <strong>SD-242</strong>. Лабораторная работа №7: создание контейнеров и виртуализация в Docker.</p>
+                <div class="hero-actions">
+                    <a class="button primary" href="#projects">Учебные проекты</a>
+                    <a class="button ghost" href="#architecture">Схема контейнеров</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img class="avatar" src="/images/avatar.png" alt="Портрет-заглушка студента">
+                <img class="hero-art" src="/images/hero.png" alt="Иллюстрация контейнерной архитектуры">
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="section-head">
+                <img src="/images/icon-docker.png" alt="" width="48" height="48">
+                <div>
+                    <h2>Информация обо мне</h2>
+                    <p>Поля с персональными данными специально оставлены как шаблоны и заменяются студентом перед сдачей.</p>
+                </div>
+            </div>
+            <div class="cards two">
+                <article class="card">
+                    <h3>Профиль</h3>
+                    <ul class="facts">
+                        <li><span>ФИО</span><strong>[Имя Фамилия]</strong></li>
+                        <li><span>Группа</span><strong>SD-242</strong></li>
+                        <li><span>Факультет</span><strong>FCIM</strong></li>
+                        <li><span>Университет</span><strong>UTM</strong></li>
+                        <li><span>Дисциплина</span><strong>Операционные системы</strong></li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>Цель лабораторной</h3>
+                    <p>Показать, как одностраничный сайт-резюме собирается из трёх независимых контейнеров: HTML в <code>web</code>, изображения в <code>images</code>, CSS в <code>styles</code>. Браузер обращается только к порту 8080, а внутренние сервисы общаются через Docker Network.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="education" class="section">
+            <div class="section-head">
+                <img src="/images/icon-education.png" alt="" width="48" height="48">
+                <div>
+                    <h2>Образование</h2>
+                    <p>Краткая учебная траектория без вымышленных дипломов и дат защиты.</p>
+                </div>
+            </div>
+            <ol class="timeline">
+                <li>
+                    <h3>Universitatea Tehnică a Moldovei</h3>
+                    <p>Факультет компьютеров, информатики и микроэлектроники (FCIM). Группа SD-242.</p>
+                    <p class="muted">Годы обучения: [2022 — 2026]</p>
+                </li>
+                <li>
+                    <h3>Курс «Операционные системы»</h3>
+                    <p>Лабораторные работы по планированию процессов, системным командам, управлению памятью и контейнеризации.</p>
+                    <p class="muted">Текущая работа: лабораторная №7</p>
+                </li>
+            </ol>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="section-head">
+                <img src="/images/icon-skills.png" alt="" width="48" height="48">
+                <div>
+                    <h2>Технические навыки</h2>
+                    <p>Навыки, которые действительно встречаются в лабораторных работах курса.</p>
+                </div>
+            </div>
+            <div class="skill-grid">
+                <div class="skill"><span>Java / JavaFX</span><div class="bar"><i style="width:75%"></i></div></div>
+                <div class="skill"><span>Python</span><div class="bar"><i style="width:80%"></i></div></div>
+                <div class="skill"><span>Linux / PowerShell</span><div class="bar"><i style="width:70%"></i></div></div>
+                <div class="skill"><span>Docker / Compose</span><div class="bar"><i style="width:78%"></i></div></div>
+                <div class="skill"><span>Сети и HTTP</span><div class="bar"><i style="width:68%"></i></div></div>
+                <div class="skill"><span>HTML5 / CSS3</span><div class="bar"><i style="width:72%"></i></div></div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="section-head">
+                <img src="/images/icon-projects.png" alt="" width="48" height="48">
+                <div>
+                    <h2>Учебные проекты</h2>
+                    <p>Реальные лабораторные работы курса операционных систем, а не вымышленное портфолио.</p>
+                </div>
+            </div>
+            <div class="cards three">
+                <article class="card project">
+                    <img src="/images/icon-education.png" alt="">
+                    <h3>Лабораторная 1</h3>
+                    <p>Планировщик процессов на Java/JavaFX: периодический таймер, отложенная задача и будильник.</p>
+                </article>
+                <article class="card project">
+                    <img src="/images/icon-skills.png" alt="">
+                    <h3>Лабораторные 4–6</h3>
+                    <p>Алгоритмы планирования, системные сетевые команды и управление памятью.</p>
+                </article>
+                <article class="card project">
+                    <img src="/images/icon-docker.png" alt="">
+                    <h3>Лабораторная 7</h3>
+                    <p>Три контейнера Nginx, reverse proxy, Docker Volume, сеть и контейнеризация лабораторной 1.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="section-head">
+                <img src="/images/icon-contact.png" alt="" width="48" height="48">
+                <div>
+                    <h2>Контактная информация</h2>
+                    <p>Шаблонные контакты. Перед сдачей замените их своими данными.</p>
+                </div>
+            </div>
+            <div class="cards two">
+                <article class="card">
+                    <ul class="facts">
+                        <li><span>Email</span><strong>student.sd242@utm.md</strong></li>
+                        <li><span>GitHub</span><strong>github.com/[username]</strong></li>
+                        <li><span>Группа</span><strong>SD-242</strong></li>
+                        <li><span>Площадка</span><strong>ELSE / FCIM</strong></li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>Как открыть этот сайт</h3>
+                    <p>После запуска контейнеров сайт доступен только с этого компьютера:</p>
+                    <p><code>http://127.0.0.1:8080</code></p>
+                </article>
+            </div>
+        </section>
+
+        <section id="architecture" class="section">
+            <div class="section-head">
+                <img src="/images/icon-docker.png" alt="" width="48" height="48">
+                <div>
+                    <h2>Контейнерная архитектура</h2>
+                    <p>Сложный вариант лабораторной: HTML, изображения и CSS живут в разных контейнерах.</p>
+                </div>
+            </div>
+            <img class="scheme" src="/images/architecture-preview.png" alt="Схема контейнеров web, images, styles и тома">
+            <div class="cards three">
+                <article class="card">
+                    <h3>web</h3>
+                    <p>Nginx Alpine. Отдаёт <code>index.html</code> и проксирует <code>/images/</code> и <code>/styles/</code>. Единственный сервис с портом 8080 на localhost.</p>
+                </article>
+                <article class="card">
+                    <h3>images</h3>
+                    <p>Свой образ Nginx. Хранит PNG-иллюстрации и именованный том <code>lab7-images-data</code>. Порты наружу не публикуются.</p>
+                </article>
+                <article class="card">
+                    <h3>styles</h3>
+                    <p>Свой образ Nginx. Отдаёт только <code>style.css</code>. Если этот контейнер остановить, HTML останется, а оформление пропадёт.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Лабораторная работа №7 · Операционные системы · UTM FCIM · вариант: сложный</p>
+        <p class="muted">Персональные поля помечены квадратными скобками и должны быть заменены студентом.</p>
+    </footer>
+</body>
+</html>

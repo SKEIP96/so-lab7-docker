@@ -1,0 +1,5 @@
+﻿NAME          IMAGE             COMMAND                  SERVICE   CREATED         STATUS                    PORTS
+lab7-images   lab7-images:1.0   "/docker-entrypoint.…"   images    2 minutes ago   Up 26 seconds (healthy)   80/tcp
+lab7-styles   lab7-styles:1.0   "/docker-entrypoint.…"   styles    5 minutes ago   Up 19 seconds (healthy)   80/tcp
+lab7-web      lab7-web:1.0      "/docker-entrypoint.…"   web       5 minutes ago   Up 31 seconds (healthy)   127.0.0.1:8080->80/tcp
+

@@ -1,0 +1,7 @@
+﻿NETWORK ID     NAME                    DRIVER    SCOPE
+11840212697e   bridge                  bridge    local
+b7b945d9578b   host                    host      local
+96c0984dbddc   lab7-net                bridge    local
+ea922aa123d8   none                    null      local
+b7f7429f0183   server_totbuy_default   bridge    local
+

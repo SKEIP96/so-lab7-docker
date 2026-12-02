@@ -1,0 +1,9 @@
+﻿IMAGE             ID             DISK USAGE   CONTENT SIZE   EXTRA
+lab7-images:1.0   27cb6d95a459       73.3MB         20.9MB   U    
+lab7-images:1.1   27cb6d95a459       73.3MB         20.9MB   U    
+lab7-lab1:1.0     1e3032d3b49f        562MB          186MB        
+lab7-styles:1.0   b0cdd026614b       73.2MB         20.8MB   U    
+lab7-styles:1.1   b0cdd026614b       73.2MB         20.8MB   U    
+lab7-web:1.0      793a5afa4a36       73.2MB         20.8MB   U    
+lab7-web:1.1      793a5afa4a36       73.2MB         20.8MB   U    
+

@@ -1,0 +1,72 @@
+﻿[
+    {
+        "Name": "lab7-net",
+        "Id": "96c0984dbddc30834396be8506e38d2e9a1850fd38f951f0995c3e418bb15f49",
+        "Created": "2026-12-02T19:10:00.113274677Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.19.0.0/16",
+                    "Gateway": "172.19.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {
+            "com.docker.network.enable_ipv4": "true",
+            "com.docker.network.enable_ipv6": "false"
+        },
+        "Labels": {
+            "com.docker.compose.config-hash": "2c5523b34ae817dff93f86ed167260754199f3269da72e1cd3bdf000cf5fc480",
+            "com.docker.compose.network": "lab7-net",
+            "com.docker.compose.project": "lab7-docker",
+            "com.docker.compose.version": "5.1.3"
+        },
+        "Containers": {
+            "263693efd50a277cfa2881a867da6e54c401a172da3f94a600a19f32acb23d77": {
+                "Name": "lab7-styles",
+                "EndpointID": "511538a8844de183183f71f1ef8d9a1ffc62c0ee9094e2549d865de4a1332876",
+                "MacAddress": "9e:c9:67:b0:b4:2e",
+                "IPv4Address": "172.19.0.3/16",
+                "IPv6Address": ""
+            },
+            "511f2d8e61b4fff758d7655a4d7858e49009e11f36254c1fe995975952cea20f": {
+                "Name": "lab7-images",
+                "EndpointID": "4532a1958c5e10df62c90815a8acc9f214482090bdb99837108e21ac8351b3e5",
+                "MacAddress": "fe:99:5c:64:d4:1c",
+                "IPv4Address": "172.19.0.2/16",
+                "IPv6Address": ""
+            },
+            "f3bcba0ef423fcd9e54250e31207731c6faef0320fdd7154311e4846e1814ed1": {
+                "Name": "lab7-web",
+                "EndpointID": "7a5f08f04bafbc38a52b42c81c6da042064531b5e40c502c0cfd1bddbd66591b",
+                "MacAddress": "3a:5d:27:0d:5f:88",
+                "IPv4Address": "172.19.0.4/16",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.19.0.0/16": {
+                        "IPsInUse": 6,
+                        "DynamicIPsAvailable": 65530
+                    }
+                }
+            }
+        }
+    }
+]
+

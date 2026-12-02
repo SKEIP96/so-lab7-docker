@@ -1,0 +1,16 @@
+﻿attempt,target,url,status,ms
+1,html,http://127.0.0.1:8080/,200,85.3
+2,html,http://127.0.0.1:8080/,200,33.3
+3,html,http://127.0.0.1:8080/,200,32.3
+4,html,http://127.0.0.1:8080/,200,30.1
+5,html,http://127.0.0.1:8080/,200,31.7
+1,css,http://127.0.0.1:8080/styles/style.css,200,33.8
+2,css,http://127.0.0.1:8080/styles/style.css,200,33.4
+3,css,http://127.0.0.1:8080/styles/style.css,200,32.4
+4,css,http://127.0.0.1:8080/styles/style.css,200,29.7
+5,css,http://127.0.0.1:8080/styles/style.css,200,28.9
+1,image,http://127.0.0.1:8080/images/avatar.png,200,32.9
+2,image,http://127.0.0.1:8080/images/avatar.png,200,30.6
+3,image,http://127.0.0.1:8080/images/avatar.png,200,29.3
+4,image,http://127.0.0.1:8080/images/avatar.png,200,30.6
+5,image,http://127.0.0.1:8080/images/avatar.png,200,32.3

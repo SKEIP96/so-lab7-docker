@@ -1,0 +1,214 @@
+﻿{
+    "collected_at":  "2026-12-02T21:15:34",
+    "site":  "http://127.0.0.1:8080",
+    "containers":  [
+                       {
+                           "Command":  "\"/docker-entrypoint.…\"",
+                           "CreatedAt":  "2026-12-02 21:12:27 +0200 EET",
+                           "ExitCode":  0,
+                           "Health":  "healthy",
+                           "ID":  "511f2d8e61b4",
+                           "Image":  "lab7-images:1.0",
+                           "Labels":  "org.opencontainers.image.description=Static images and Docker volume demo,com.docker.compose.config-hash=7e6e3c05e51fdfae40d40060d49617beb2b277907b61026378313bc95a90a2be,com.docker.compose.image=sha256:27cb6d95a4597d8143c76b78ecc541b5a02c7e11a6ca9a14bb4e0f5dcab2ef28,com.docker.compose.oneoff=False,com.docker.compose.service=images,com.docker.compose.version=5.1.3,desktop.docker.io/ports.scheme=v2,maintainer=NGINX Docker Maintainers \u003cdocker-maint@nginx.com\u003e,org.opencontainers.image.title=lab7-images,org.opencontainers.image.version=1.0,com.docker.compose.depends_on=,com.docker.compose.project.config_files=D:\\UNIVER 5 KURS\\SO\\laba7\\Lab7_Docker\\docker-compose.yml,com.docker.compose.project.working_dir=D:\\UNIVER 5 KURS\\SO\\laba7\\Lab7_Docker,com.docker.compose.replace=lab7-images,com.docker.compose.container-number=1,com.docker.compose.project=lab7-docker",
+                           "LocalVolumes":  "1",
+                           "Mounts":  "lab7-images-da…",
+                           "Name":  "lab7-images",
+                           "Names":  "lab7-images",
+                           "Networks":  "lab7-net",
+                           "Ports":  "80/tcp",
+                           "Project":  "lab7-docker",
+                           "Publishers":  [
+                                              {
+                                                  "URL":  "",
+                                                  "TargetPort":  80,
+                                                  "PublishedPort":  0,
+                                                  "Protocol":  "tcp"
+                                              }
+                                          ],
+                           "RunningFor":  "3 minutes ago",
+                           "Service":  "images",
+                           "Size":  "0B",
+                           "State":  "running",
+                           "Status":  "Up 35 seconds (healthy)"
+                       },
+                       {
+                           "Command":  "\"/docker-entrypoint.…\"",
+                           "CreatedAt":  "2026-12-02 21:10:00 +0200 EET",
+                           "ExitCode":  0,
+                           "Health":  "healthy",
+                           "ID":  "263693efd50a",
+                           "Image":  "lab7-styles:1.0",
+                           "Labels":  "com.docker.compose.depends_on=,com.docker.compose.image=sha256:b0cdd026614ba2c6e3c2bfa6117fecf9e5d1c8953d5f5fb67efda24b97478dac,com.docker.compose.project=lab7-docker,com.docker.compose.project.working_dir=D:\\UNIVER 5 KURS\\SO\\laba7\\Lab7_Docker,org.opencontainers.image.title=lab7-styles,com.docker.compose.oneoff=False,com.docker.compose.version=5.1.3,desktop.docker.io/ports.scheme=v2,com.docker.compose.config-hash=8cd93e12d72fb4d5f64226544df9f0013d77067a8c8b334ba69388add1297a74,maintainer=NGINX Docker Maintainers \u003cdocker-maint@nginx.com\u003e,org.opencontainers.image.description=CSS service for the CV site,org.opencontainers.image.version=1.0,com.docker.compose.container-number=1,com.docker.compose.project.config_files=D:\\UNIVER 5 KURS\\SO\\laba7\\Lab7_Docker\\docker-compose.yml,com.docker.compose.service=styles",
+                           "LocalVolumes":  "0",
+                           "Mounts":  "",
+                           "Name":  "lab7-styles",
+                           "Names":  "lab7-styles",
+                           "Networks":  "lab7-net",
+                           "Ports":  "80/tcp",
+                           "Project":  "lab7-docker",
+                           "Publishers":  [
+                                              {
+                                                  "URL":  "",
+                                                  "TargetPort":  80,
+                                                  "PublishedPort":  0,
+                                                  "Protocol":  "tcp"
+                                              }
+                                          ],
+                           "RunningFor":  "5 minutes ago",
+                           "Service":  "styles",
+                           "Size":  "0B",
+                           "State":  "running",
+                           "Status":  "Up 29 seconds (healthy)"
+                       },
+                       {
+                           "Command":  "\"/docker-entrypoint.…\"",
+                           "CreatedAt":  "2026-12-02 21:10:00 +0200 EET",
+                           "ExitCode":  0,
+                           "Health":  "healthy",
+                           "ID":  "f3bcba0ef423",
+                           "Image":  "lab7-web:1.0",
+                           "Labels":  "desktop.docker.io/ports/80/tcp=127.0.0.1:8080,org.opencontainers.image.description=CV HTML and Nginx reverse proxy,com.docker.compose.config-hash=f8a5a6261bb5179e4101d58d912f7ac0fb357433ececc549b7d0bda974170de4,com.docker.compose.image=sha256:793a5afa4a361660222d5230b1c42dfe3dd6366bf90aae933696470dac64c795,org.opencontainers.image.title=lab7-web,com.docker.compose.oneoff=False,org.opencontainers.image.version=1.0,maintainer=NGINX Docker Maintainers \u003cdocker-maint@nginx.com\u003e,com.docker.compose.depends_on=styles:service_healthy:false,images:service_healthy:false,com.docker.compose.project.config_files=D:\\UNIVER 5 KURS\\SO\\laba7\\Lab7_Docker\\docker-compose.yml,com.docker.compose.project.working_dir=D:\\UNIVER 5 KURS\\SO\\laba7\\Lab7_Docker,com.docker.compose.service=web,com.docker.compose.version=5.1.3,desktop.docker.io/ports.scheme=v2,com.docker.compose.container-number=1,com.docker.compose.project=lab7-docker",
+                           "LocalVolumes":  "0",
+                           "Mounts":  "",
+                           "Name":  "lab7-web",
+                           "Names":  "lab7-web",
+                           "Networks":  "lab7-net",
+                           "Ports":  "127.0.0.1:8080-\u003e80/tcp",
+                           "Project":  "lab7-docker",
+                           "Publishers":  [
+                                              {
+                                                  "URL":  "127.0.0.1",
+                                                  "TargetPort":  80,
+                                                  "PublishedPort":  8080,
+                                                  "Protocol":  "tcp"
+                                              }
+                                          ],
+                           "RunningFor":  "5 minutes ago",
+                           "Service":  "web",
+                           "Size":  "0B",
+                           "State":  "running",
+                           "Status":  "Up 41 seconds (healthy)"
+                       }
+                   ],
+    "images":  [
+                   "lab7-lab1,1.0,562MB,1e3032d3b49f",
+                   "lab7-images,1.0,73.3MB,27cb6d95a459",
+                   "lab7-images,1.1,73.3MB,27cb6d95a459",
+                   "lab7-web,1.0,73.2MB,793a5afa4a36",
+                   "lab7-web,1.1,73.2MB,793a5afa4a36",
+                   "lab7-styles,1.0,73.2MB,b0cdd026614b",
+                   "lab7-styles,1.1,73.2MB,b0cdd026614b"
+               ],
+    "stats":  [
+                  "lab7-web,0.00%,13.88MiB / 64MiB,21.69%,17",
+                  "lab7-images,0.00%,14.37MiB / 48MiB,29.93%,17",
+                  "lab7-styles,0.00%,13.91MiB / 48MiB,28.99%,17"
+              ],
+    "http":  [
+                 {
+                     "attempt":  1,
+                     "target":  "html",
+                     "url":  "http://127.0.0.1:8080/",
+                     "status":  "200",
+                     "ms":  85.3
+                 },
+                 {
+                     "attempt":  2,
+                     "target":  "html",
+                     "url":  "http://127.0.0.1:8080/",
+                     "status":  "200",
+                     "ms":  33.3
+                 },
+                 {
+                     "attempt":  3,
+                     "target":  "html",
+                     "url":  "http://127.0.0.1:8080/",
+                     "status":  "200",
+                     "ms":  32.3
+                 },
+                 {
+                     "attempt":  4,
+                     "target":  "html",
+                     "url":  "http://127.0.0.1:8080/",
+                     "status":  "200",
+                     "ms":  30.1
+                 },
+                 {
+                     "attempt":  5,
+                     "target":  "html",
+                     "url":  "http://127.0.0.1:8080/",
+                     "status":  "200",
+                     "ms":  31.7
+                 },
+                 {
+                     "attempt":  1,
+                     "target":  "css",
+                     "url":  "http://127.0.0.1:8080/styles/style.css",
+                     "status":  "200",
+                     "ms":  33.8
+                 },
+                 {
+                     "attempt":  2,
+                     "target":  "css",
+                     "url":  "http://127.0.0.1:8080/styles/style.css",
+                     "status":  "200",
+                     "ms":  33.4
+                 },
+                 {
+                     "attempt":  3,
+                     "target":  "css",
+                     "url":  "http://127.0.0.1:8080/styles/style.css",
+                     "status":  "200",
+                     "ms":  32.4
+                 },
+                 {
+                     "attempt":  4,
+                     "target":  "css",
+                     "url":  "http://127.0.0.1:8080/styles/style.css",
+                     "status":  "200",
+                     "ms":  29.7
+                 },
+                 {
+                     "attempt":  5,
+                     "target":  "css",
+                     "url":  "http://127.0.0.1:8080/styles/style.css",
+                     "status":  "200",
+                     "ms":  28.9
+                 },
+                 {
+                     "attempt":  1,
+                     "target":  "image",
+                     "url":  "http://127.0.0.1:8080/images/avatar.png",
+                     "status":  "200",
+                     "ms":  32.9
+                 },
+                 {
+                     "attempt":  2,
+                     "target":  "image",
+                     "url":  "http://127.0.0.1:8080/images/avatar.png",
+                     "status":  "200",
+                     "ms":  30.6
+                 },
+                 {
+                     "attempt":  3,
+                     "target":  "image",
+                     "url":  "http://127.0.0.1:8080/images/avatar.png",
+                     "status":  "200",
+                     "ms":  29.3
+                 },
+                 {
+                     "attempt":  4,
+                     "target":  "image",
+                     "url":  "http://127.0.0.1:8080/images/avatar.png",
+                     "status":  "200",
+                     "ms":  30.6
+                 },
+                 {
+                     "attempt":  5,
+                     "target":  "image",
+                     "url":  "http://127.0.0.1:8080/images/avatar.png",
+                     "status":  "200",
+                     "ms":  32.3
+                 }
+             ]
+}

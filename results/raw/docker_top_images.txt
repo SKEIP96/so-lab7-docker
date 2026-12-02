@@ -1,0 +1,19 @@
+﻿UID                 PID                 PPID                C                   STIME               TTY                 TIME                CMD
+root                12188               12163               0                   19:14               ?                   00:00:00            nginx: master process nginx -g daemon off;
+statd               12212               12188               0                   19:14               ?                   00:00:00            nginx: worker process
+statd               12213               12188               0                   19:14               ?                   00:00:00            nginx: worker process
+statd               12214               12188               0                   19:14               ?                   00:00:00            nginx: worker process
+statd               12215               12188               0                   19:14               ?                   00:00:00            nginx: worker process
+statd               12216               12188               0                   19:14               ?                   00:00:00            nginx: worker process
+statd               12217               12188               0                   19:14               ?                   00:00:00            nginx: worker process
+statd               12218               12188               0                   19:14               ?                   00:00:00            nginx: worker process
+statd               12219               12188               0                   19:14               ?                   00:00:00            nginx: worker process
+statd               12220               12188               0                   19:14               ?                   00:00:00            nginx: worker process
+statd               12221               12188               0                   19:14               ?                   00:00:00            nginx: worker process
+statd               12222               12188               0                   19:14               ?                   00:00:00            nginx: worker process
+statd               12223               12188               0                   19:14               ?                   00:00:00            nginx: worker process
+statd               12224               12188               0                   19:14               ?                   00:00:00            nginx: worker process
+statd               12225               12188               0                   19:14               ?                   00:00:00            nginx: worker process
+statd               12226               12188               0                   19:14               ?                   00:00:00            nginx: worker process
+statd               12227               12188               0                   19:14               ?                   00:00:00            nginx: worker process
+

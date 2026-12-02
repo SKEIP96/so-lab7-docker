@@ -1,0 +1,7 @@
+.git
+.gitignore
+target
+.mvn
+*.docx
+*.pdf
+README.md

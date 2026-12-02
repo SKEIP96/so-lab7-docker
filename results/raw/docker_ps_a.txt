@@ -1,0 +1,5 @@
+﻿CONTAINER ID   IMAGE             COMMAND                  CREATED         STATUS                    PORTS                    NAMES
+511f2d8e61b4   lab7-images:1.0   "/docker-entrypoint.…"   2 minutes ago   Up 26 seconds (healthy)   80/tcp                   lab7-images
+f3bcba0ef423   lab7-web:1.0      "/docker-entrypoint.…"   5 minutes ago   Up 31 seconds (healthy)   127.0.0.1:8080->80/tcp   lab7-web
+263693efd50a   lab7-styles:1.0   "/docker-entrypoint.…"   5 minutes ago   Up 19 seconds (healthy)   80/tcp                   lab7-styles
+

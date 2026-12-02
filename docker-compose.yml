@@ -1,0 +1,111 @@
+name: lab7-docker
+
+services:
+  web:
+    build:
+      context: ./web
+      dockerfile: Dockerfile
+    image: lab7-web:1.0
+    container_name: lab7-web
+    ports:
+      - "127.0.0.1:8080:80"
+    networks:
+      - lab7-net
+    depends_on:
+      images:
+        condition: service_healthy
+      styles:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+    deploy:
+      resources:
+        limits:
+          cpus: "0.50"
+          memory: 64M
+    restart: unless-stopped
+
+  images:
+    build:
+      context: ./images
+      dockerfile: Dockerfile
+    image: lab7-images:1.0
+    container_name: lab7-images
+    volumes:
+      - lab7-images-data:/usr/share/nginx/html/persistent
+    networks:
+      - lab7-net
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/avatar.png"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+    deploy:
+      resources:
+        limits:
+          cpus: "0.30"
+          memory: 48M
+    restart: unless-stopped
+
+  styles:
+    build:
+      context: ./styles
+      dockerfile: Dockerfile
+    image: lab7-styles:1.0
+    container_name: lab7-styles
+    networks:
+      - lab7-net
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/style.css"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+    deploy:
+      resources:
+        limits:
+          cpus: "0.30"
+          memory: 48M
+    restart: unless-stopped
+
+  lab1:
+    build:
+      context: ./lab1
+      dockerfile: Dockerfile
+    image: lab7-lab1:1.0
+    container_name: lab7-lab1
+    profiles: ["lab1"]
+    networks:
+      - lab7-net
+    deploy:
+      resources:
+        limits:
+          cpus: "0.75"
+          memory: 256M
+
+  registry:
+    image: registry:2.8
+    container_name: lab7-registry
+    profiles: ["registry"]
+    ports:
+      - "127.0.0.1:5000:5000"
+    volumes:
+      - lab7-registry-data:/var/lib/registry
+    networks:
+      - lab7-net
+
+networks:
+  lab7-net:
+    name: lab7-net
+    driver: bridge
+
+volumes:
+  lab7-images-data:
+    name: lab7-images-data
+  lab7-registry-data:
+    name: lab7-registry-data

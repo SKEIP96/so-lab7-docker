@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640">
+  <rect width="1100" height="640" fill="#0b1220"/>
+  <text x="40" y="42" fill="#e6eefc" font-size="24" font-family="Segoe UI, sans-serif">01>@0B>@=0O 7  :>=B59=5@=0O 0@E8B5:BC@0</text>
+  <text x="40" y="68" fill="#93a4c3" font-size="14" font-family="Segoe UI, sans-serif">!5BL lab7-net (bridge) · ?>@B 8080 B>;L:> C web · B>< lab7-images-data</text>
+
+  <rect x="40" y="100" width="200" height="120" rx="16" fill="#1e293b" stroke="#60a5fa"/>
+  <text x="140" y="150" text-anchor="middle" fill="#e6eefc" font-size="18" font-family="Segoe UI, sans-serif">@0C75@</text>
+  <text x="140" y="176" text-anchor="middle" fill="#93a4c3" font-size="13" font-family="Segoe UI, sans-serif">127.0.0.1:8080</text>
+
+  <rect x="330" y="80" width="420" height="480" rx="24" fill="#111827" stroke="#334155"/>
+  <text x="540" y="118" text-anchor="middle" fill="#93a4c3" font-size="14" font-family="Segoe UI, sans-serif">Docker Network: lab7-net</text>
+
+  <rect x="370" y="150" width="340" height="90" rx="14" fill="#1d4ed8"/>
+  <text x="540" y="186" text-anchor="middle" fill="#fff" font-size="18" font-family="Segoe UI, sans-serif">web / lab7-web:1.0</text>
+  <text x="540" y="210" text-anchor="middle" fill="#dbeafe" font-size="13" font-family="Segoe UI, sans-serif">Nginx · HTML · reverse proxy · :80</text>
+
+  <rect x="370" y="280" width="340" height="90" rx="14" fill="#0f766e"/>
+  <text x="540" y="316" text-anchor="middle" fill="#fff" font-size="18" font-family="Segoe UI, sans-serif">images / lab7-images:1.0</text>
+  <text x="540" y="340" text-anchor="middle" fill="#ccfbf1" font-size="13" font-family="Segoe UI, sans-serif">PNG · DNS-8<O images · ?>@B =5 >?C1;8:>20=</text>
+
+  <rect x="370" y="410" width="340" height="90" rx="14" fill="#6d28d9"/>
+  <text x="540" y="446" text-anchor="middle" fill="#fff" font-size="18" font-family="Segoe UI, sans-serif">styles / lab7-styles:1.0</text>
+  <text x="540" y="470" text-anchor="middle" fill="#ede9fe" font-size="13" font-family="Segoe UI, sans-serif">style.css · DNS-8<O styles · ?>@B =5 >?C1;8:>20=</text>
+
+  <rect x="820" y="280" width="240" height="90" rx="14" fill="#1e3a5f" stroke="#38bdf8"/>
+  <text x="940" y="316" text-anchor="middle" fill="#e6eefc" font-size="16" font-family="Segoe UI, sans-serif">Volume</text>
+  <text x="940" y="340" text-anchor="middle" fill="#7dd3fc" font-size="13" font-family="Segoe UI, sans-serif">lab7-images-data</text>
+
+  <rect x="820" y="430" width="240" height="90" rx="14" fill="#1f2937" stroke="#64748b"/>
+  <text x="940" y="466" text-anchor="middle" fill="#e6eefc" font-size="16" font-family="Segoe UI, sans-serif">lab1 profile</text>
+  <text x="940" y="490" text-anchor="middle" fill="#94a3b8" font-size="13" font-family="Segoe UI, sans-serif">>B45;L=K9 70?CA:</text>
+
+  <path d="M240 160 H330" stroke="#60a5fa" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M540 240 V280" stroke="#5eead4" stroke-width="3" fill="none"/>
+  <path d="M540 370 V410" stroke="#c4b5fd" stroke-width="3" fill="none"/>
+  <path d="M710 325 H820" stroke="#38bdf8" stroke-width="3" fill="none"/>
+  <text x="60" y="600" fill="#64748b" font-size="13" font-family="Segoe UI, sans-serif">HTTP: / ’ web HTML; /images/ ’ images; /styles/ ’ styles. lab1 =5 CG0AB2C5B 2 A09B5.</text>
+</svg>

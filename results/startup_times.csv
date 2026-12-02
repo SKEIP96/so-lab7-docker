@@ -1,0 +1,5 @@
+﻿service,action,ms
+all,compose-up-until-healthy,11280.1
+lab7-web,start-until-healthy,5331.9
+lab7-images,start-until-healthy,5822.7
+lab7-styles,start-until-healthy,5278.5
